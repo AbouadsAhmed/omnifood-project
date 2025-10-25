@@ -38,6 +38,10 @@ html {
   display: grid;
   column-gap: 6.4rem;
   row-gap: 9.6rem;
+  margin-bottom: 9.6rem;
+}
+.grid:last-child {
+  margin-bottom: 0;
 }
 .grid--2-cols {
   grid-template-columns: repeat(2, 1fr);
@@ -175,4 +179,24 @@ body {
 }
 .margin-right-sm {
   margin-right: 1.6rem;
+}
+.margin-bottom-md {
+  margin-bottom: 4.8rem !important;
+}
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+.list-item {
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+.list-icon {
+  width: 3rem;
+  height: 3rem;
+  color: #cf711f;
 }
